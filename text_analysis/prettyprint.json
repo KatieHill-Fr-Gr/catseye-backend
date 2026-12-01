@@ -1,0 +1,48 @@
+{
+    "root": {
+        "type": "root",
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "children": [
+            {
+                "type": "paragraph",
+                "format": "",
+                "indent": 0,
+                "version": 1,
+                "children": [
+                    {
+                        "mode": "normal",
+                        "text": "This summer, make a splash in our latest swimwear collection. Made for the French Riviera, each piece is designed to show off every curve and comes with sustainability stitched in thanks to a range of fabrics made from recycled ocean plastic. Ready to dive in? ",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                    },
+                    {
+                        "type": "linebreak",
+                        "version": 1
+                    },
+                    {
+                        "type": "linebreak",
+                        "version": 1
+                    },
+                    {
+                        "mode": "normal",
+                        "text": "Discover the collection",
+                        "type": "text",
+                        "style": "",
+                        "detail": 0,
+                        "format": 0,
+                        "version": 1
+                    }
+                ],
+                "direction": "ltr",
+                "textStyle": "",
+                "textFormat": 0
+            }
+        ],
+        "direction": "ltr"
+    }
+}

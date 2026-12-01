@@ -15,6 +15,7 @@ django-cors-headers = "*"
 whitenoise = "*"
 gunicorn = "*"
 deepl = "*"
+pytest = "*"
 
 [dev-packages]
 
